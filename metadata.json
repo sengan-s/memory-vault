@@ -1,0 +1,9 @@
+
+{
+  "name": "MEMOROX",
+  "description": "A digital memory vault to securely store, organize, and relive personal memories with smart insights powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
